@@ -1,28 +1,28 @@
 class Dvn < Formula
   desc "Version control for large data files"
   homepage "https://mgao6767.github.io/dvn/"
-  version "0.7.1"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/mgao6767/dvn/releases/download/v0.7.1/dvn-aarch64-apple-darwin.tar.gz"
-      sha256 "293761e137206806e6d9e8519883a4cd13710fd68654a3438a6b6b5269983290"
+      url "https://github.com/mgao6767/dvn/releases/download/v0.8.0/dvn-aarch64-apple-darwin.tar.gz"
+      sha256 "242b5d1c83edbde4193b86ff6a9898f9a8cb77927b2bbc9f774a600c285635aa"
     end
     on_intel do
-      url "https://github.com/mgao6767/dvn/releases/download/v0.7.1/dvn-x86_64-apple-darwin.tar.gz"
-      sha256 "d02928fbe65addf52cb8cf15e53ef8873fd9ae3f07e4f5cc4086ce2e0fb66ac9"
+      url "https://github.com/mgao6767/dvn/releases/download/v0.8.0/dvn-x86_64-apple-darwin.tar.gz"
+      sha256 "d97f29e0b14042bcee8411aef99cb561fb035bb436ae9a84165f56a918552183"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mgao6767/dvn/releases/download/v0.7.1/dvn-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "fecfae99879fa9e943ff930140afaa00437cdf8dfe446fa1de6110a6d1037550"
+      url "https://github.com/mgao6767/dvn/releases/download/v0.8.0/dvn-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "027702e1e8fe8e8f7047755ecca90d75ffe54bd3ee80b9c8243b9e039765514c"
     end
     on_intel do
-      url "https://github.com/mgao6767/dvn/releases/download/v0.7.1/dvn-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "25163b39050a417c2a81da4a8b73c6a6f350cb99c5ba07d26a9ad6584b3cc0dd"
+      url "https://github.com/mgao6767/dvn/releases/download/v0.8.0/dvn-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "98da20788e35ce5eac4b9b75aae20ab5d6fe4ea049bbcc520afdef720b992d66"
     end
   end
 
